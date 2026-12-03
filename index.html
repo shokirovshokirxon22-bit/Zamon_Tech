@@ -1,245 +1,713 @@
 <!DOCTYPE html>
 <html lang="uz">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bosh sahifa | ZamonTech</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <header><div class="wrap">
-        <a 
-            class="logo" href="index.html">
-
-            <i>
-                Z
-            </i>
-
-            <span>
-                Zamon
-                <b>
-                    Tech
-                </b>
-            </span>
-        </a>
-        <nav>
-            <a href="index.html" class="active">Bosh sahifa</a>
-
-            <a href="services.html">Xizmatlar va narxlar</a>
-        
-            <a href="portfolio.html">Qilingan ishlar</a>
-        
-            <a href="order.html">Buyurtma berish</a>
-        
-            <a href="contact.html">Aloqa</a>
-        </nav>
-    </div>
-    </header>
-
-
-    <main>
-        <div class="wrap">
-            <section class="hero">
-                <h1>
-                    Sayt va ilovangizni biz yaratamiz
-                </h1>
-
-                <p>
-                    Biznesingiz uchun veb-sayt, mobil ilova yoki Telegram bot kerakmi? G'oyangizni ayting, biz uni tayyor mahsulotga aylantiramiz.
-                </p>
-
-                <a class="btn" href="order.html">
-                    Buyurtma berish
-                </a>
-
-                <a class="btn ghost" href="portfolio.html">
-                    Ishlarimizni ko'rish
-                </a>
-            </section>
-
-            <section class="stats">
-                <div>
-                    <strong>
-                        60+
-                    </strong>
-                    
-                    <span>
-                        Tugallangan loyiha
-                    </span>
-                </div>
-                <div>
-                    <strong>
-                        35
-                    </strong>
-                    
-                    <span>
-                        Mamnun mijoz
-                    </span>
-                </div>
-
-                <div>
-                    <strong>
-                        5 yil
-                    </strong>
-
-                    <span>
-                        Tajriba
-                    </span>
-                </div>
-
-                <div>
-                    <strong>
-                        24/7
-                    </strong>
-
-                    <span>
-                        Qo'llab-quvvatlash
-                    </span>
-                </div>
-            </section>
-
-            <h2>
-                Nimalar qilib beramiz
-            </h2>
-
-            <p class="sub">
-                Loyihani g'oyadan ishga tushirishgacha o'zimiz olib boramiz.
-            </p>
-
-            <div class="grid">
-                <div class="card"> 
-                    <div class="ico">
-                        W
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="ZamonTech - veb-sayt, mobil ilova, Telegram bot va UI/UX dizayn yaratish studiyasi.">
+        <title>
+            Bosh sahifa | ZamonTech
+        </title>
+        <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg menyu-panel">
+                <div class="container">
+                    <a class="logotip navbar-brand p-0" href="index.html">
+                        <i>
+                            Z
+                        </i>
+                        <span>
+                            Zamon
+                            <b>
+                                Tech
+                            </b>
+                        </span>
+                    </a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menyu" aria-controls="menyu" aria-expanded="false" aria-label="Menyuni ochish">
+                        <span class="navbar-toggler-icon">
+                        </span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="menyu">
+                        <ul class="navbar-nav gap-lg-1 mt-3 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html" aria-current="page">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="order.html">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
                     </div>
-                    
-                    <h3>
-                        Veb-saytlar
-                    </h3>
-                    
-                    <p>
-                        Vizitka, internet-do'kon va korporativ saytlar. Telefonga moslashgan holda
+                </div>
+            </nav>
+        </header>
+        <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index:1090">
+            <div id="muvaffaqiyatXabar" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+                <div class="d-flex">
+                    <div class="toast-body">
+                        <i class="bi bi-check-circle me-2">
+                        </i>
+                        Rahmat! Arizangiz qabul qilindi, 24 soat ichida bog'lanamiz.
+                    </div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Yopish">
+                    </button>
+                </div>
+            </div>
+        </div>
+        <main>
+            <div class="container">
+                <section>
+                    <div id="boshSlayd" class="carousel slide carousel-fade bosh-slayd" aria-label="Asosiy slayd">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#boshSlayd" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1-slayd">
+                            </button>
+                            <button type="button" data-bs-target="#boshSlayd" data-bs-slide-to="1" aria-label="2-slayd">
+                            </button>
+                            <button type="button" data-bs-target="#boshSlayd" data-bs-slide-to="2" aria-label="3-slayd">
+                            </button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="slayd-fon slayd-1" role="img" aria-label="Veb-sayt">
+                                </div>
+                                <div class="slayd-matn">
+                                    <span class="slayd-belgi">
+                                        Veb-sayt
+                                    </span>
+                                    <h1>
+                                        Sayt va ilovangizni biz yaratamiz
+                                    </h1>
+                                    <p>
+                                        Biznesingiz uchun zamonaviy, telefonga moslashgan va tez ishlaydigan veb-sayt.
+                                    </p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a class="btn btn-light" href="order.html">
+                                            Buyurtma berish
+                                        </a>
+                                        <a class="btn tugma-oq-chiziq" href="portfolio.html">
+                                            Ishlarimizni ko'rish
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="slayd-fon slayd-2" role="img" aria-label="Mobil ilova">
+                                </div>
+                                <div class="slayd-matn">
+                                    <span class="slayd-belgi">
+                                        Mobil ilova
+                                    </span>
+                                    <h1>
+                                        Android va iOS uchun ilovalar
+                                    </h1>
+                                    <p>
+                                        Mijozlaringiz doim yoningizda bo'lsin: qulay, tez va chiroyli mobil ilova.
+                                    </p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a class="btn btn-light" href="services.html">
+                                            Narxlarni ko'rish
+                                        </a>
+                                        <a class="btn tugma-oq-chiziq" href="order.html">
+                                            Bepul maslahat
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="slayd-fon slayd-3" role="img" aria-label="Telegram bot">
+                                </div>
+                                <div class="slayd-matn">
+                                    <span class="slayd-belgi">
+                                        Telegram bot
+                                    </span>
+                                    <h1>
+                                        Buyurtmalarni bot qabul qilsin
+                                    </h1>
+                                    <p>
+                                        Telegram bot mijozlar bilan aloqani va to'lovlarni avtomatlashtiradi.
+                                    </p>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a class="btn btn-light" href="portfolio.html">
+                                            Namunalar
+                                        </a>
+                                        <a class="btn tugma-oq-chiziq" href="contact.html">
+                                            Bog'lanish
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#boshSlayd" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true">
+                            </span>
+                            <span class="visually-hidden">
+                                Oldingi
+                            </span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#boshSlayd" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true">
+                            </span>
+                            <span class="visually-hidden">
+                                Keyingi
+                            </span>
+                        </button>
+                    </div>
+                </section>
+                <section class="statistika">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3">
+                            <div class="statistika-quti">
+                                <strong data-son="60" data-belgi="+">
+                                    60+
+                                </strong>
+                                <span>
+                                    Tugallangan loyiha
+                                </span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="statistika-quti">
+                                <strong data-son="35">
+                                    35
+                                </strong>
+                                <span>
+                                    Mamnun mijoz
+                                </span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="statistika-quti">
+                                <strong data-son="5" data-belgi=" yil">
+                                    5 yil
+                                </strong>
+                                <span>
+                                    Tajriba
+                                </span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="statistika-quti">
+                                <strong>
+                                    24/7
+                                </strong>
+                                <span>
+                                    Qo'llab-quvvatlash
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <h2 class="bolim-sarlavha">
+                    Nimalar qilib beramiz
+                </h2>
+                <p class="bolim-izoh">
+                    Loyihani g'oyadan ishga tushirishgacha o'zimiz olib boramiz.
+                </p>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="card xizmat-karta">
+                            <div class="ikonka">
+                                <i class="bi bi-globe2">
+                                </i>
+                            </div>
+                            <h3>
+                                Veb-saytlar
+                            </h3>
+                            <p>
+                                Vizitka, internet-do'kon va korporativ saytlar. Telefonga moslashgan holda.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="card xizmat-karta">
+                            <div class="ikonka">
+                                <i class="bi bi-phone">
+                                </i>
+                            </div>
+                            <h3>
+                                Mobil ilovalar
+                            </h3>
+                            <p>
+                                Android va iOS uchun qulay, tez ishlaydigan ilovalar.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="card xizmat-karta">
+                            <div class="ikonka">
+                                <i class="bi bi-telegram">
+                                </i>
+                            </div>
+                            <h3>
+                                Telegram botlar
+                            </h3>
+                            <p>
+                                Buyurtma qabul qilish va mijozlar bilan aloqani avtomatlashtirish.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="card xizmat-karta">
+                            <div class="ikonka">
+                                <i class="bi bi-palette2">
+                                </i>
+                            </div>
+                            <h3>
+                                UI/UX dizayn
+                            </h3>
+                            <p>
+                                Chiroyli va tushunarli interfeys maketlari.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="bolim-sarlavha">
+                    Nega aynan biz?
+                </h2>
+                <p class="bolim-izoh">
+                    Mijozlarimiz bizni shu sabablar uchun tanlaydi.
+                </p>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="d-flex gap-3">
+                            <div class="ikonka flex-shrink-0">
+                                <i class="bi bi-lightning-charge">
+                                </i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-bold mb-1">
+                                    Tez topshiramiz
+                                </h3>
+                                <p class="text-secondary small mb-0">
+                                    Vizitka saytni 5-7 kunda tayyorlab beramiz.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="d-flex gap-3">
+                            <div class="ikonka flex-shrink-0">
+                                <i class="bi bi-phone-flip">
+                                </i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-bold mb-1">
+                                    Har qanday ekranda
+                                </h3>
+                                <p class="text-secondary small mb-0">
+                                    Sayt telefon, planshet va kompyuterda bir xil chiroyli ko'rinadi.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="d-flex gap-3">
+                            <div class="ikonka flex-shrink-0">
+                                <i class="bi bi-shield-check">
+                                </i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-bold mb-1">
+                                    Kafolat va yordam
+                                </h3>
+                                <p class="text-secondary small mb-0">
+                                    Topshirgandan keyin ham xatolarni tuzatib, yordam beramiz.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 paydo">
+                        <div class="d-flex gap-3">
+                            <div class="ikonka flex-shrink-0">
+                                <i class="bi bi-cash-coin">
+                                </i>
+                            </div>
+                            <div>
+                                <h3 class="fs-6 fw-bold mb-1">
+                                    Halol narx
+                                </h3>
+                                <p class="text-secondary small mb-0">
+                                    Narx oldindan kelishiladi, yashirin to'lovlar yo'q.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="bolim-sarlavha">
+                    So'nggi ishlarimiz
+                </h2>
+                <p class="bolim-izoh">
+                    Yaqinda topshirgan loyihalarimizdan.
+                </p>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 paydo">
+                        <a class="card ish-karta text-decoration-none" href="portfolio.html">
+                            <div class="ish-rasm">
+                                <img src="assets/img/gul-olami.svg" alt="Gul Olami" loading="lazy">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge nishon-asosiy mb-2">
+                                    Internet-do'kon
+                                </span>
+                                <h3>
+                                    Gul Olami
+                                </h3>
+                                <p>
+                                    Gul yetkazib berish do'koni, to'lov va buyurtma kuzatuvi bilan.
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 col-lg-4 paydo">
+                        <a class="card ish-karta text-decoration-none" href="portfolio.html">
+                            <div class="ish-rasm">
+                                <img src="assets/img/tez-taksi.svg" alt="TezTaksi" loading="lazy">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge nishon-asosiy mb-2">
+                                    Mobil ilova
+                                </span>
+                                <h3>
+                                    TezTaksi
+                                </h3>
+                                <p>
+                                    Taksi chaqirish ilovasi.
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6 col-lg-4 paydo">
+                        <a class="card ish-karta text-decoration-none" href="portfolio.html">
+                            <div class="ish-rasm">
+                                <img src="assets/img/soglom-klinika.svg" alt="Sog'lom Klinika" loading="lazy">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge nishon-asosiy mb-2">
+                                    Veb-sayt
+                                </span>
+                                <h3>
+                                    Sog'lom Klinika
+                                </h3>
+                                <p>
+                                    Shifokorga onlayn yozilish tizimi.
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a class="btn btn-outline-primary" href="portfolio.html">
+                        Barcha ishlarni ko'rish
+                        <i class="bi bi-arrow-right ms-1">
+                        </i>
+                    </a>
+                </div>
+                <h2 class="bolim-sarlavha text-center">
+                    Mijozlarimiz fikri
+                </h2>
+                <p class="bolim-izoh text-center mx-auto">
+                    Biz bilan ishlagan odamlar nima deydi.
+                </p>
+                <div id="fikrSlayder" class="carousel slide mx-auto pb-5" style="max-width:820px">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="fikr-karta">
+                                <div class="yulduzlar">
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                </div>
+                                <p>
+                                    Sayt ochilgandan keyin buyurtmalar ikki baravar oshdi. Hammasi tushunarli va o'z vaqtida topshirildi.
+                                </p>
+                                <div class="fikr-egasi">
+                                    <b>
+                                        Gul Olami MChJ
+                                    </b>
+                                    Internet-do'kon egasi
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="fikr-karta">
+                                <div class="yulduzlar">
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                </div>
+                                <p>
+                                    Onlayn yozilish tizimi qabulxonadagi navbatni ancha kamaytirdi. Bemorlarimiz juda mamnun.
+                                </p>
+                                <div class="fikr-egasi">
+                                    <b>
+                                        Sog'lom Klinika
+                                    </b>
+                                    Klinika boshqaruvchisi
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="fikr-karta">
+                                <div class="yulduzlar">
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                    <i class="bi bi-star-fill">
+                                    </i>
+                                </div>
+                                <p>
+                                    Telegram bot buyurtmalarni o'zi qabul qiladi. Endi telefon qo'ng'iroqlari uchun alohida odam kerak emas.
+                                </p>
+                                <div class="fikr-egasi">
+                                    <b>
+                                        Non Uyi
+                                    </b>
+                                    Pekarnya egasi
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators qoramtir-nuqta mb-0">
+                        <button type="button" data-bs-target="#fikrSlayder" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1-fikr">
+                        </button>
+                        <button type="button" data-bs-target="#fikrSlayder" data-bs-slide-to="1" aria-label="2-fikr">
+                        </button>
+                        <button type="button" data-bs-target="#fikrSlayder" data-bs-slide-to="2" aria-label="3-fikr">
+                        </button>
+                    </div>
+                </div>
+                <h2 class="bolim-sarlavha">
+                    Ko'p beriladigan savollar
+                </h2>
+                <p class="bolim-izoh">
+                    Buyurtma berishdan oldin eng ko'p so'raladigan savollarga javoblar.
+                </p>
+                <div class="accordion" id="savollar">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#savol0" aria-expanded="true" aria-controls="savol0">
+                                Sayt yaratish qancha vaqt oladi?
+                            </button>
+                        </h3>
+                        <div id="savol0" class="accordion-collapse collapse show" data-bs-parent="#savollar">
+                            <div class="accordion-body text-secondary">
+                                Vizitka sayt odatda 5-7 kun, korporativ sayt 2-3 hafta, internet-do'kon esa 3-5 hafta ichida tayyor bo'ladi. Aniq muddat loyiha murakkabligiga bog'liq.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#savol1" aria-expanded="false" aria-controls="savol1">
+                                Narxga nimalar kiradi?
+                            </button>
+                        </h3>
+                        <div id="savol1" class="accordion-collapse collapse" data-bs-parent="#savollar">
+                            <div class="accordion-body text-secondary">
+                                Dizayn, dasturlash, telefon uchun moslashtirish va saytni ishga tushirish narxga kiradi. Domen va hosting alohida, lekin tanlashda yordam beramiz.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#savol2" aria-expanded="false" aria-controls="savol2">
+                                Topshirgandan keyin yordam berasizmi?
+                            </button>
+                        </h3>
+                        <div id="savol2" class="accordion-collapse collapse" data-bs-parent="#savollar">
+                            <div class="accordion-body text-secondary">
+                                Ha. Loyiha topshirilgandan keyin ham xatolarni bepul tuzatamiz va kerak bo'lsa yangi imkoniyatlar qo'shib beramiz.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#savol3" aria-expanded="false" aria-controls="savol3">
+                                To'lov qanday amalga oshiriladi?
+                            </button>
+                        </h3>
+                        <div id="savol3" class="accordion-collapse collapse" data-bs-parent="#savollar">
+                            <div class="accordion-body text-secondary">
+                                Ishni boshlashda oldindan qisman to'lov, qolgani loyiha topshirilganda to'lanadi. Naqd va karta orqali to'lash mumkin.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#savol4" aria-expanded="false" aria-controls="savol4">
+                                Tayyor sayt tahrirlash mumkinmi?
+                            </button>
+                        </h3>
+                        <div id="savol4" class="accordion-collapse collapse" data-bs-parent="#savollar">
+                            <div class="accordion-body text-secondary">
+                                Albatta. Matn, rasm va narxlarni o'zingiz o'zgartira olishingiz uchun qulay boshqaruv paneli ham qilib beramiz.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <section class="chaqiruv">
+                    <h2>
+                        Loyihangizni boshlaymizmi?
+                    </h2>
+                    <p class="mb-4 opacity-75">
+                        Formani to'ldiring, 24 soat ichida bog'lanib, narx va muddatni aytamiz.
                     </p>
-                </div>
-
-            <div class="card">
-                <div class="ico">
-                    A
-                </div>
-                
-                <h3>
-                    Mobil ilovalar
-                </h3>
-                
-                <p>
-                    Android va iOS uchun qulay, tez ishlaydigan ilovalar.
-                </p>
+                    <a class="btn btn-light btn-lg" href="order.html">
+                        Buyurtma berish
+                    </a>
+                </section>
             </div>
-
-            <div class="card">
-                <div class="ico">
-                    B
-                </div>
-                
-                <h3>
-                    Telegram botlar
-                </h3>
-                <p>
-                    Buyurtma qabul qilish va mijozlar bilan aloqani avtomatlashtirish.
-                </p>
-            </div>
-            <div class="card">
-                <div class="ico">
-                    D
-                </div>
-
-                <h3>
-                    UI/UX dizayn
-                </h3>
-                
-                <p>
-                    Chiroyli va tushunarli interfeys maketlari.
-                </p>
-            </div>
-        </div>
-            <h2>
-                So'nggi ishlarimiz
-            </h2>
-
-            <div class="grid">
-                <a class="card work " href="portfolio.html">
-                    <div class="shot s1">
-
-                    </div>
-                    
-                    <div class="body">
-                        <span class="badge">
-                            Internet-do'kon
-                        </span>
-                        
-                        <h3>
-                            Gul Olami
-                        </h3>
-                        
-                        <p>
-                            Gul yetkazib berish do'koni, to'lov va buyurtma kuzatuvi bilan.
+        </main>
+        <footer class="mt-auto">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <a class="logotip mb-3" href="index.html">
+                            <i>
+                                Z
+                            </i>
+                            <span class="text-white">
+                                Zamon
+                                <b style="color:#a5b4fc">
+                                    Tech
+                                </b>
+                            </span>
+                        </a>
+                        <p class="mb-3">
+                            Veb-sayt, mobil ilova va Telegram botlarni g'oyadan ishga tushirishgacha o'zimiz yaratib beramiz.
                         </p>
+                        <div class="ijtimoiy">
+                            <a href="https://t.me/Shokirov_Shokirxon" target="_blank" rel="noopener" aria-label="Telegram">
+                                <i class="bi bi-telegram">
+                                </i>
+                            </a>
+                            <a href="tel:+998910592141" aria-label="Telefon">
+                                <i class="bi bi-telephone-fill">
+                                </i>
+                            </a>
+                            <a href="mailto:shokirovshokirxon22@gmail.com" aria-label="Email">
+                                <i class="bi bi-envelope-fill">
+                                </i>
+                            </a>
+                        </div>
                     </div>
-                </a>
-                
-                <a class="card work phone" href="portfolio.html">
-                    <div class="shot s2">
-
+                    <div class="col-6 col-lg-3 offset-lg-1">
+                        <h5>
+                            Sahifalar
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="index.html">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li>
+                                <a href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="order.html">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li>
+                                <a href="contact.html">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
                     </div>
-                    
-                    <div class="body">
-                        <span class="badge">
-                            Mobil ilova
-                        </span>
-                        
-                        <h3>
-                            TezTaksi
-                        </h3>
-                        
-                        <p>
-                            Taksi chaqirish ilovasi.
-                        </p>
-                    
+                    <div class="col-6 col-lg-4">
+                        <h5>
+                            Aloqa
+                        </h5>
+                        <ul>
+                            <li>
+                                <i class="bi bi-telephone me-2">
+                                </i>
+                                +998 91 059 21 41
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope me-2">
+                                </i>
+                                shokirovshokirxon22@gmail.com
+                            </li>
+                            <li>
+                                <i class="bi bi-telegram me-2">
+                                </i>
+                                @Shokirov_Shokirxon
+                            </li>
+                            <li>
+                                <i class="bi bi-geo-alt me-2">
+                                </i>
+                                Qo'qon shahar
+                            </li>
+                        </ul>
                     </div>
-                </a>
-                
-                <a class="card work " href="portfolio.html">
-                    <div class="shot s3">
-
-                    </div>
-                    <div class="body">
-                        <span class="badge">
-                            Veb-sayt
-                        </span>
-                        
-                        <h3>
-                            Sog'lom Klinika
-                        </h3>
-                        
-                        <p>
-                            Shifokorga onlayn yozilish tizimi.
-                        </p>
-                    </div>
-                </a>
+                </div>
+                <div class="pastki-qism">
+                    <span>
+                        2026 ZamonTech. Barcha huquqlar himoyalangan.
+                    </span>
+                    <span>
+                        Veb-sayt va ilovalar yaratish studiyasi
+                    </span>
+                </div>
             </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="wrap">
-            <span>
-                2026 ZamonTech. Barcha huquqlar himoyalangan.
-            </span>
-            
-            <span>
-                Veb-sayt va ilovalar yaratish studiyasi
-            </span>
-        
-        </div>
-    </footer>
-</body>
+        </footer>
+        <button id="tepagaTugma" type="button" aria-label="Tepaga qaytish">
+            <i class="bi bi-arrow-up">
+            </i>
+        </button>
+        <script src="assets/js/bootstrap.bundle.min.js">
+        </script>
+        <script src="assets/js/main.js">
+        </script>
+    </body>
 </html>

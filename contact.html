@@ -1,134 +1,381 @@
 <!DOCTYPE html>
 <html lang="uz">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Aloqa | ZamonTech</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <div class="wrap">
-            <a class="logo" href="index.html">
-
-                <i>
-                    Z
-                </i>
-
-                <span>
-                    Zamon
-                    <b>
-                        Tech
-                    </b>
-                </span>
-            </a>
-            <nav>
-                <a href="index.html">Bosh sahifa</a>
-
-                <a href="services.html">Xizmatlar va narxlar</a>
-
-                <a href="portfolio.html">Qilingan ishlar</a>
-
-                <a href="order.html">Buyurtma berish</a>
-
-                <a href="contact.html" class="active">Aloqa</a>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="ZamonTech - veb-sayt, mobil ilova, Telegram bot va UI/UX dizayn yaratish studiyasi.">
+        <title>
+            Aloqa | ZamonTech
+        </title>
+        <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg menyu-panel">
+                <div class="container">
+                    <a class="logotip navbar-brand p-0" href="index.html">
+                        <i>
+                            Z
+                        </i>
+                        <span>
+                            Zamon
+                            <b>
+                                Tech
+                            </b>
+                        </span>
+                    </a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menyu" aria-controls="menyu" aria-expanded="false" aria-label="Menyuni ochish">
+                        <span class="navbar-toggler-icon">
+                        </span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="menyu">
+                        <ul class="navbar-nav gap-lg-1 mt-3 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="order.html">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="contact.html" aria-current="page">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </nav>
+        </header>
+        <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index:1090">
+            <div id="muvaffaqiyatXabar" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+                <div class="d-flex">
+                    <div class="toast-body">
+                        <i class="bi bi-check-circle me-2">
+                        </i>
+                        Rahmat! Arizangiz qabul qilindi, 24 soat ichida bog'lanamiz.
+                    </div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Yopish">
+                    </button>
+                </div>
+            </div>
         </div>
-    </header>
-
-    <main>
-        <div class="wrap">
-            <h1>
-                Biz haqimizda va aloqa
-            </h1>
-
-            <p class="sub">
-                ZamonTech 2025-yildan beri kichik va o'rta biznes uchun saytlar va ilovalar yaratadi.
-            </p>
-
-            <div class="cols">
-                <div class="card">
-                    <h3>
-                        Aloqa ma'lumotlari
-                    </h3>
-
-                    <p style="margin-top:10px">
-                        Telefon: +998 91 059 21 41<br>
-                        Email: shokirovshokirxon22@gmail.com<br>
-                        Telegram: @Shokirov_Shokirxon<br>
-                        Manzil: Qo'qon Shahar
+        <main>
+            <div class="container">
+                <div class="sahifa-boshi">
+                    <h1>
+                        Biz haqimizda va aloqa
+                    </h1>
+                    <p class="bolim-izoh mb-4">
+                        ZamonTech 2025-yildan beri kichik va o'rta biznes uchun saytlar va ilovalar yaratadi.
                     </p>
                 </div>
-
-                <div class="card">
-                    <h3>
-                        Ish vaqti
-                    </h3>
-
-                    <table style="min-width:0;margin-top:10px">
-                        <tbody>
-                            <tr>
-                                <td>Dushanba - Juma</td>
-                                <td>09:00 - 18:00</td>
-                            </tr>
-                            <tr>
-                                <td>Shanba</td>
-                                <td>10:00 - 15:00</td>
-                            </tr>
-                            <tr>
-                                <td>Yakshanba</td>
-                                <td>Dam olish</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card p-4 h-100">
+                            <h3 class="fs-5 fw-bold">
+                                Aloqa ma'lumotlari
+                            </h3>
+                            <ul class="aloqa-royxat">
+                                <li>
+                                    <i class="bi bi-telephone">
+                                    </i>
+                                    <a href="tel:+998910592141">
+                                        +998 91 059 21 41
+                                    </a>
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope">
+                                    </i>
+                                    <a href="mailto:shokirovshokirxon22@gmail.com" class="text-break">
+                                        shokirovshokirxon22@gmail.com
+                                    </a>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telegram">
+                                    </i>
+                                    <a href="https://t.me/Shokirov_Shokirxon" target="_blank" rel="noopener">
+                                        @Shokirov_Shokirxon
+                                    </a>
+                                </li>
+                                <li>
+                                    <i class="bi bi-geo-alt">
+                                    </i>
+                                    <span>
+                                        Qo'qon shahar
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card p-4 h-100">
+                            <h3 class="fs-5 fw-bold">
+                                Ish vaqti
+                            </h3>
+                            <table class="table table-borderless mt-2 mb-0">
+                                <tbody>
+                                    <tr>
+                                        <td class="ps-0">
+                                            Dushanba - Juma
+                                        </td>
+                                        <td class="text-end fw-semibold">
+                                            09:00 - 18:00
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-0">
+                                            Shanba
+                                        </td>
+                                        <td class="text-end fw-semibold">
+                                            10:00 - 15:00
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-0">
+                                            Yakshanba
+                                        </td>
+                                        <td class="text-end">
+                                            <span class="badge nishon-sariq">
+                                                Dam olish
+                                            </span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="xarita-quti h-100">
+                            <iframe title="Qo'qon shahri xaritasi" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=70.88%2C40.50%2C71.04%2C40.58&layer=mapnik">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="bolim-sarlavha">
+                    Jamoamiz
+                </h2>
+                <p class="bolim-izoh">
+                    Loyihalaringiz ustida ishlaydigan odamlar.
+                </p>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-4 paydo">
+                        <div class="card jamoa-karta">
+                            <img src="assets/img/team-1.svg" alt="Shokirxon">
+                            <h3>
+                                Shokirxon
+                            </h3>
+                            <div class="lavozim">
+                                Loyiha rahbari
+                            </div>
+                            <p>
+                                Mijozlar bilan ishlash
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 paydo">
+                        <div class="card jamoa-karta">
+                            <img src="assets/img/team-2.svg" alt="Abdulmalik">
+                            <h3>
+                                Abdulmalik
+                            </h3>
+                            <div class="lavozim">
+                                Dizayner
+                            </div>
+                            <p>
+                                UI/UX
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 paydo">
+                        <div class="card jamoa-karta">
+                            <img src="assets/img/team-3.svg" alt="Yunusali">
+                            <h3>
+                                Yunusali
+                            </h3>
+                            <div class="lavozim">
+                                Dasturchi
+                            </div>
+                            <p>
+                                Veb va mobil
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="bolim-sarlavha">
+                    Savolingiz bormi?
+                </h2>
+                <p class="bolim-izoh">
+                    Xabar qoldiring, tez orada javob beramiz.
+                </p>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <form id="aloqaForma" class="forma-quti" novalidate="">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="aloqaIsm">
+                                        Ismingiz *
+                                    </label>
+                                    <input id="aloqaIsm" class="form-control" type="text" required="">
+                                    <div class="invalid-feedback">
+                                        Ismingizni yozing.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="aloqaEmail">
+                                        Email *
+                                    </label>
+                                    <input id="aloqaEmail" class="form-control" type="email" required="">
+                                    <div class="invalid-feedback">
+                                        To'g'ri email yozing.
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="aloqaXabar">
+                                        Xabar *
+                                    </label>
+                                    <textarea id="aloqaXabar" class="form-control" required=""></textarea>
+                                    <div class="invalid-feedback">
+                                        Xabar yozing.
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary px-4" type="submit">
+                                        Yuborish
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
-
-            <h2>
-                Jamoamiz
-            </h2>
-
-            <div class="tbox">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Ism</th>
-                            <th>Lavozim</th>
-                            <th>Mutaxassisligi</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Shokirxon</td>
-                            <td>Loyiha rahbari</td>
-                            <td>Mijozlar bilan ishlash</td>
-                        </tr>
-                        <tr>
-                            <td>Abdulmalik</td>
-                            <td>Dizayner</td>
-                            <td>UI/UX</td>
-                        </tr>
-                        <tr>
-                            <td>Yunusali</td>
-                            <td>Dasturchi</td>
-                            <td>Veb va mobil</td>
-                        </tr>
-                    </tbody>
-                </table>
+        </main>
+        <footer class="mt-auto">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <a class="logotip mb-3" href="index.html">
+                            <i>
+                                Z
+                            </i>
+                            <span class="text-white">
+                                Zamon
+                                <b style="color:#a5b4fc">
+                                    Tech
+                                </b>
+                            </span>
+                        </a>
+                        <p class="mb-3">
+                            Veb-sayt, mobil ilova va Telegram botlarni g'oyadan ishga tushirishgacha o'zimiz yaratib beramiz.
+                        </p>
+                        <div class="ijtimoiy">
+                            <a href="https://t.me/Shokirov_Shokirxon" target="_blank" rel="noopener" aria-label="Telegram">
+                                <i class="bi bi-telegram">
+                                </i>
+                            </a>
+                            <a href="tel:+998910592141" aria-label="Telefon">
+                                <i class="bi bi-telephone-fill">
+                                </i>
+                            </a>
+                            <a href="mailto:shokirovshokirxon22@gmail.com" aria-label="Email">
+                                <i class="bi bi-envelope-fill">
+                                </i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3 offset-lg-1">
+                        <h5>
+                            Sahifalar
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="index.html">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li>
+                                <a href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="order.html">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li>
+                                <a href="contact.html">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <h5>
+                            Aloqa
+                        </h5>
+                        <ul>
+                            <li>
+                                <i class="bi bi-telephone me-2">
+                                </i>
+                                +998 91 059 21 41
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope me-2">
+                                </i>
+                                shokirovshokirxon22@gmail.com
+                            </li>
+                            <li>
+                                <i class="bi bi-telegram me-2">
+                                </i>
+                                @Shokirov_Shokirxon
+                            </li>
+                            <li>
+                                <i class="bi bi-geo-alt me-2">
+                                </i>
+                                Qo'qon shahar
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pastki-qism">
+                    <span>
+                        2026 ZamonTech. Barcha huquqlar himoyalangan.
+                    </span>
+                    <span>
+                        Veb-sayt va ilovalar yaratish studiyasi
+                    </span>
+                </div>
             </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="wrap">
-            <span>
-                2026 ZamonTech. Barcha huquqlar himoyalangan.
-            </span>
-
-            <span>
-                Veb-sayt va ilovalar yaratish studiyasi
-            </span>
-        </div>
-    </footer>
-</body>
+        </footer>
+        <button id="tepagaTugma" type="button" aria-label="Tepaga qaytish">
+            <i class="bi bi-arrow-up">
+            </i>
+        </button>
+        <script src="assets/js/bootstrap.bundle.min.js">
+        </script>
+        <script src="assets/js/main.js">
+        </script>
+    </body>
 </html>

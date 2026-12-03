@@ -1,171 +1,404 @@
 <!DOCTYPE html>
 <html lang="uz">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Buyurtma berish | ZamonTech</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <div class="wrap">
-            <a class="logo" href="index.html">
-
-                <i>
-                    Z
-                </i>
-
-                <span>
-                    Zamon
-                    <b>
-                        Tech
-                    </b>
-                </span>
-            </a>
-            <nav>
-                <a href="index.html">Bosh sahifa</a>
-
-                <a href="services.html">Xizmatlar va narxlar</a>
-
-                <a href="portfolio.html">Qilingan ishlar</a>
-
-                <a href="order.html" class="active">Buyurtma berish</a>
-
-                <a href="contact.html">Aloqa</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <div class="wrap">
-            <h1>
-                Buyurtma berish
-            </h1>
-
-            <p class="sub">
-                Loyihangiz haqida yozing. Biz 24 soat ichida bog'lanamiz.
-            </p>
-
-            <div class="cols">
-                <form action="#" method="post">
-                    <div class="row">
-                        <div>
-                            <label for="ism">Ism va familiya *</label>
-                            <input id="ism" type="text" required>
-                        </div>
-
-                        <div>
-                            <label for="tel">Telefon raqam *</label>
-                            <input id="tel" type="tel" placeholder="+998 90 123 45 67" required>
-                        </div>
-                    </div>
-
-                    <label for="email">Email</label>
-                    <input id="email" type="email" placeholder="ism@pochta.uz">
-
-                    <div class="row">
-                        <div>
-                            <label for="tur">Nima kerak? *</label>
-                            <select id="tur" required>
-                                <option value="">Tanlang</option>
-                                <option>Veb-sayt</option>
-                                <option>Internet-do'kon</option>
-                                <option>Mobil ilova</option>
-                                <option>Telegram bot</option>
-                                <option>UI/UX dizayn</option>
-                            </select>
-                        </div>
-
-                        <div>
-                            <label for="byudjet">Byudjet</label>
-                            <select id="byudjet">
-                                <option>Kelishamiz</option>
-                                <option>3 mln gacha</option>
-                                <option>3-10 mln</option>
-                                <option>10-30 mln</option>
-                                <option>30 mln dan ko'p</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <label for="sana">Qachongacha tayyor bo'lsin?</label>
-                    <input id="sana" type="date">
-
-                    <label for="info">Loyiha tavsifi *</label>
-                    <textarea id="info" placeholder="Nima qilmoqchisiz, kimlar uchun, qanday funksiyalar kerak?" required></textarea>
-
-                    <label>Qanday bog'lanaylik?</label>
-                    <div class="radios">
-                        <label>
-                            <input type="radio" name="aloqa" checked>
-                            Telefon
-                        </label>
-
-                        <label>
-                            <input type="radio" name="aloqa">
-                            Telegram
-                        </label>
-
-                        <label>
-                            <input type="radio" name="aloqa">
-                            Email
-                        </label>
-                    </div>
-
-                    <div class="check">
-                        <label>
-                            <input type="checkbox" required>
-                            Ma'lumotlarimni qayta ishlashga roziman
-                        </label>
-                    </div>
-
-                    <button class="btn" type="submit">
-                        Buyurtmani yuborish
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="ZamonTech - veb-sayt, mobil ilova, Telegram bot va UI/UX dizayn yaratish studiyasi.">
+        <title>
+            Buyurtma berish | ZamonTech
+        </title>
+        <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg menyu-panel">
+                <div class="container">
+                    <a class="logotip navbar-brand p-0" href="index.html">
+                        <i>
+                            Z
+                        </i>
+                        <span>
+                            Zamon
+                            <b>
+                                Tech
+                            </b>
+                        </span>
+                    </a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menyu" aria-controls="menyu" aria-expanded="false" aria-label="Menyuni ochish">
+                        <span class="navbar-toggler-icon">
+                        </span>
                     </button>
-                </form>
-
-                <div class="card">
-                    <h3>
-                        Buyurtmadan keyin nima bo'ladi?
-                    </h3>
-
-                    <ol class="steps" style="margin-top:18px">
-                        <li>
-                            <div>
-                                <b>Arizani ko'rib chiqamiz</b>
-                                <span>24 soat ichida javob beramiz.</span>
-                            </div>
-                        </li>
-
-                        <li>
-                            <div>
-                                <b>Bog'lanamiz</b>
-                                <span>Tafsilotlarni aniqlab, narx va muddatni aytamiz.</span>
-                            </div>
-                        </li>
-
-                        <li>
-                            <div>
-                                <b>Ishni boshlaymiz</b>
-                                <span>Shartnoma tuzilgach loyiha ustida ishlaymiz.</span>
-                            </div>
-                        </li>
-                    </ol>
+                    <div class="collapse navbar-collapse justify-content-end" id="menyu">
+                        <ul class="navbar-nav gap-lg-1 mt-3 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="order.html" aria-current="page">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index:1090">
+            <div id="muvaffaqiyatXabar" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+                <div class="d-flex">
+                    <div class="toast-body">
+                        <i class="bi bi-check-circle me-2">
+                        </i>
+                        Rahmat! Arizangiz qabul qilindi, 24 soat ichida bog'lanamiz.
+                    </div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Yopish">
+                    </button>
                 </div>
             </div>
         </div>
-    </main>
-
-    <footer>
-        <div class="wrap">
-            <span>
-                2026 ZamonTech. Barcha huquqlar himoyalangan.
-            </span>
-
-            <span>
-                Veb-sayt va ilovalar yaratish studiyasi
-            </span>
-        </div>
-    </footer>
-</body>
+        <main>
+            <div class="container">
+                <div class="sahifa-boshi">
+                    <h1>
+                        Buyurtma berish
+                    </h1>
+                    <p class="bolim-izoh mb-4">
+                        Loyihangiz haqida yozing. Biz 24 soat ichida bog'lanamiz.
+                    </p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <form id="buyurtmaForma" class="forma-quti needs-validation" action="#" method="post" novalidate="">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="ism">
+                                        Ism va familiya *
+                                    </label>
+                                    <input id="ism" class="form-control" type="text" required="">
+                                    <div class="invalid-feedback">
+                                        Ismingizni yozing.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="tel">
+                                        Telefon raqam *
+                                    </label>
+                                    <input id="tel" class="form-control" type="tel" placeholder="+998 90 123 45 67" pattern="\+998 \d{2} \d{3} \d{2} \d{2}" required="">
+                                    <div class="invalid-feedback">
+                                        Raqamni to'liq yozing.
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="email">
+                                        Email
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="bi bi-envelope">
+                                            </i>
+                                        </span>
+                                        <input id="email" class="form-control" type="email" placeholder="ism@pochta.uz">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="tur">
+                                        Nima kerak? *
+                                    </label>
+                                    <select id="tur" class="form-select" required="">
+                                        <option value="">
+                                            Tanlang
+                                        </option>
+                                        <option>
+                                            Veb-sayt
+                                        </option>
+                                        <option>
+                                            Internet-do'kon
+                                        </option>
+                                        <option>
+                                            Mobil ilova
+                                        </option>
+                                        <option>
+                                            Telegram bot
+                                        </option>
+                                        <option>
+                                            UI/UX dizayn
+                                        </option>
+                                    </select>
+                                    <div class="invalid-feedback">
+                                        Turini tanlang.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="byudjet">
+                                        Byudjet
+                                    </label>
+                                    <select id="byudjet" class="form-select">
+                                        <option>
+                                            Kelishamiz
+                                        </option>
+                                        <option>
+                                            3 mln gacha
+                                        </option>
+                                        <option>
+                                            3-10 mln
+                                        </option>
+                                        <option>
+                                            10-30 mln
+                                        </option>
+                                        <option>
+                                            30 mln dan ko'p
+                                        </option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="sana">
+                                        Qachongacha tayyor bo'lsin?
+                                    </label>
+                                    <input id="sana" class="form-control" type="date">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="tavsif">
+                                        Loyiha tavsifi *
+                                    </label>
+                                    <textarea id="tavsif" class="form-control" placeholder="Nima qilmoqchisiz, kimlar uchun, qanday funksiyalar kerak?" required=""></textarea>
+                                    <div class="invalid-feedback">
+                                        Loyiha haqida qisqacha yozing.
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <span class="form-label d-block">
+                                        Qanday bog'lanaylik?
+                                    </span>
+                                    <div class="d-flex flex-wrap gap-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="aloqa" id="aloqaTelefon" checked="">
+                                            <label class="form-check-label fw-normal" for="aloqaTelefon">
+                                                Telefon
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="aloqa" id="aloqaTelegram">
+                                            <label class="form-check-label fw-normal" for="aloqaTelegram">
+                                                Telegram
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="aloqa" id="aloqaPochta">
+                                            <label class="form-check-label fw-normal" for="aloqaPochta">
+                                                Email
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="rozilik" required="">
+                                        <label class="form-check-label fw-normal" for="rozilik">
+                                            Ma'lumotlarimni qayta ishlashga roziman
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            Davom etish uchun rozilik bering.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100 py-3" type="submit">
+                                        <i class="bi bi-send me-2">
+                                        </i>
+                                        Buyurtmani yuborish
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="card p-4 mb-4">
+                            <h3 class="fs-5 fw-bold">
+                                Buyurtmadan keyin nima bo'ladi?
+                            </h3>
+                            <ol class="bosqichlar mt-3">
+                                <li>
+                                    <div>
+                                        <b>
+                                            Arizani ko'rib chiqamiz
+                                        </b>
+                                        <span>
+                                            24 soat ichida javob beramiz.
+                                        </span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div>
+                                        <b>
+                                            Bog'lanamiz
+                                        </b>
+                                        <span>
+                                            Tafsilotlarni aniqlab, narx va muddatni aytamiz.
+                                        </span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div>
+                                        <b>
+                                            Ishni boshlaymiz
+                                        </b>
+                                        <span>
+                                            Shartnoma tuzilgach loyiha ustida ishlaymiz.
+                                        </span>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="card p-4 bg-primary-subtle border-0">
+                            <h3 class="fs-6 fw-bold">
+                                <i class="bi bi-headset me-2 text-primary">
+                                </i>
+                                Shoshilyapsizmi?
+                            </h3>
+                            <p class="small text-secondary mb-2">
+                                Bevosita qo'ng'iroq qiling yoki Telegramga yozing:
+                            </p>
+                            <a class="fw-semibold d-block" href="tel:+998910592141">
+                                +998 91 059 21 41
+                            </a>
+                            <a class="fw-semibold d-block" href="https://t.me/Shokirov_Shokirxon" target="_blank" rel="noopener">
+                                @Shokirov_Shokirxon
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="mt-auto">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <a class="logotip mb-3" href="index.html">
+                            <i>
+                                Z
+                            </i>
+                            <span class="text-white">
+                                Zamon
+                                <b style="color:#a5b4fc">
+                                    Tech
+                                </b>
+                            </span>
+                        </a>
+                        <p class="mb-3">
+                            Veb-sayt, mobil ilova va Telegram botlarni g'oyadan ishga tushirishgacha o'zimiz yaratib beramiz.
+                        </p>
+                        <div class="ijtimoiy">
+                            <a href="https://t.me/Shokirov_Shokirxon" target="_blank" rel="noopener" aria-label="Telegram">
+                                <i class="bi bi-telegram">
+                                </i>
+                            </a>
+                            <a href="tel:+998910592141" aria-label="Telefon">
+                                <i class="bi bi-telephone-fill">
+                                </i>
+                            </a>
+                            <a href="mailto:shokirovshokirxon22@gmail.com" aria-label="Email">
+                                <i class="bi bi-envelope-fill">
+                                </i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3 offset-lg-1">
+                        <h5>
+                            Sahifalar
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="index.html">
+                                    Bosh sahifa
+                                </a>
+                            </li>
+                            <li>
+                                <a href="services.html">
+                                    Xizmatlar va narxlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="portfolio.html">
+                                    Qilingan ishlar
+                                </a>
+                            </li>
+                            <li>
+                                <a href="order.html">
+                                    Buyurtma berish
+                                </a>
+                            </li>
+                            <li>
+                                <a href="contact.html">
+                                    Aloqa
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <h5>
+                            Aloqa
+                        </h5>
+                        <ul>
+                            <li>
+                                <i class="bi bi-telephone me-2">
+                                </i>
+                                +998 91 059 21 41
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope me-2">
+                                </i>
+                                shokirovshokirxon22@gmail.com
+                            </li>
+                            <li>
+                                <i class="bi bi-telegram me-2">
+                                </i>
+                                @Shokirov_Shokirxon
+                            </li>
+                            <li>
+                                <i class="bi bi-geo-alt me-2">
+                                </i>
+                                Qo'qon shahar
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pastki-qism">
+                    <span>
+                        2026 ZamonTech. Barcha huquqlar himoyalangan.
+                    </span>
+                    <span>
+                        Veb-sayt va ilovalar yaratish studiyasi
+                    </span>
+                </div>
+            </div>
+        </footer>
+        <button id="tepagaTugma" type="button" aria-label="Tepaga qaytish">
+            <i class="bi bi-arrow-up">
+            </i>
+        </button>
+        <script src="assets/js/bootstrap.bundle.min.js">
+        </script>
+        <script src="assets/js/main.js">
+        </script>
+    </body>
 </html>
